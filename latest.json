@@ -1,0 +1,8 @@
+{
+  "version": "0.13.0-dev.14",
+  "url": "https://raw.githubusercontent.com/victordinor-max/InventorReview-updates/main/releases/0.13.0-dev.14/InventorReview.Core.dll",
+  "sha256": "E42D0B3EE1B01394CC29096DF7991483CF50C0BDF953332EABEB73BEA41121A0",
+  "signature": "lHBEzbF6xqvV8iLwLxNxrRAkuhBoSRcHkKtI0nG6sNUqm4xjjZL7NSaUhyLWCvJFdO1g0ykpYAC4HIDIMfyW8Q==",
+  "minLoader": 1,
+  "notes": "Первая версия с обновлением из интернета."
+}
